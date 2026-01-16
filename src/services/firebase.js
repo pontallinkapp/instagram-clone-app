@@ -4,12 +4,12 @@ import { initializeAuth, getReactNativePersistence } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyC61M-mcCdlkudNOvqtpMNO6XU28Ds3Tng",
-  authDomain: "instagram-clone-app-3f538.firebaseapp.com",
-  projectId: "instagram-clone-app-3f538",
-  storageBucket: "instagram-clone-app-3f538.appspot.com",
-  messagingSenderId: "923663435657",
-  appId: "1:923663435657:web:55648541fad8fbcfd30358",
+  apiKey: "AIzaSyBb2SESOsryXJa6hG8CA7o_QO9W4-uUl_o",
+  authDomain: "pontallink-5845f.firebaseapp.com",
+  projectId: "pontallink-5845f",
+  storageBucket: "pontallink-5845f.firebasestorage.app",
+  messagingSenderId: "504823659379",
+  appId: "1:504823659379:android:ac0cfd57f134d6bf4a2306"
 };
 
 const app = initializeApp(firebaseConfig);

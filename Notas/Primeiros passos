@@ -1,0 +1,33 @@
+Duvias:
+
+Consigo criar um template de login do firebase ?
+
+-Abrir um email no firebase e criar um novo projeto.
+
+-Criar um repositorio explicando como fazer, passando pritns das telas, e até um vídeo exxplicativo.
+
+-Sobre segurança:
+
+🔐 Sobre segurança (ponto importante)
+❓ Ele consegue ver minha senha?
+
+❌ Não.
+O Firebase nunca armazena senha em texto puro.
+
+Mas ele consegue ver:
+
+📧 E-mail
+
+🆔 UID do usuário
+
+📅 Quando você criou a conta
+
+📅 Último login
+
+📱 Método de login (email/senha)
+
+📂 E dependendo do app: fotos, posts, dados etc.
+
+👉 Isso já é informação pessoal suficiente pra não usar dados reais.
+
+
